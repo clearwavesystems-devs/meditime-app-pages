@@ -55,3 +55,4 @@ To update pages, edit the HTML files in this repository and push to `main`. GitH
 
 **Owner:** ClearWave System
 **Contact:** privacy@clearwavesystem.com
+# meditime-app-pages
